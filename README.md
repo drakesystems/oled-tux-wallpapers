@@ -1,0 +1,47 @@
+# OLED Neon Tux Wallpapers
+
+Minimalist wallpapers for 15 Linux distributions: Tux with a neon glow and distro emblem on true black (`#000000`).
+
+<p align="center">
+  <img src="images/arch.jpeg" width="800" alt="Arch Linux neon Tux wallpaper">
+</p>
+
+## Features
+
+- **True black background:** OLED and AMOLED pixels stay off, for deep contrast and potential power savings
+- **Clean design:** no text labels, just Tux, a neon outline, glowing eyes and the distro emblem
+- **16:9:** made for desktop monitors and laptops
+- **Consistent template:** looks cohesive in a slideshow or when you distro-hop
+
+## Gallery
+
+Click a wallpaper to open it at full size.
+
+| | | |
+|:---:|:---:|:---:|
+| <a href="images/arch.jpeg"><img src="images/arch.jpeg" width="260" alt="Arch Linux"></a><br>**Arch Linux** | <a href="images/bazzite.jpeg"><img src="images/bazzite.jpeg" width="260" alt="Bazzite"></a><br>**Bazzite** | <a href="images/cachy.jpeg"><img src="images/cachy.jpeg" width="260" alt="CachyOS"></a><br>**CachyOS** |
+| <a href="images/debian.jpeg"><img src="images/debian.jpeg" width="260" alt="Debian"></a><br>**Debian** | <a href="images/endeavour.jpeg"><img src="images/endeavour.jpeg" width="260" alt="EndeavourOS"></a><br>**EndeavourOS** | <a href="images/fedora.jpeg"><img src="images/fedora.jpeg" width="260" alt="Fedora"></a><br>**Fedora** |
+| <a href="images/kali.jpeg"><img src="images/kali.jpeg" width="260" alt="Kali Linux"></a><br>**Kali Linux** | <a href="images/linuxmint.jpeg"><img src="images/linuxmint.jpeg" width="260" alt="Linux Mint"></a><br>**Linux Mint** | <a href="images/manjaro.jpeg"><img src="images/manjaro.jpeg" width="260" alt="Manjaro"></a><br>**Manjaro** |
+| <a href="images/nix.jpeg"><img src="images/nix.jpeg" width="260" alt="NixOS"></a><br>**NixOS** | <a href="images/opensuse.jpeg"><img src="images/opensuse.jpeg" width="260" alt="openSUSE"></a><br>**openSUSE** | <a href="images/parrot.jpeg"><img src="images/parrot.jpeg" width="260" alt="Parrot OS"></a><br>**Parrot OS** |
+| <a href="images/popos.jpeg"><img src="images/popos.jpeg" width="260" alt="Pop!_OS"></a><br>**Pop!_OS** | <a href="images/rhel.jpeg"><img src="images/rhel.jpeg" width="260" alt="Red Hat Enterprise Linux"></a><br>**RHEL** | <a href="images/ubuntu.jpeg"><img src="images/ubuntu.jpeg" width="260" alt="Ubuntu"></a><br>**Ubuntu** |
+
+## Usage
+
+1. Clone the repo, or download a single image from the gallery:
+
+   ```bash
+   git clone https://github.com/drakesystems/oled-tux-wallpapers.git
+   ```
+
+2. Open your desktop's background settings.
+3. Select your wallpaper and set scaling to **Fill** or **Zoom**.
+
+## OLED Tips
+
+- Use a transparent or auto-hiding panel/dock to keep the screen black edge to edge.
+- Rotate wallpapers with your desktop's slideshow feature or a tool such as Variety.
+
+## Credits and Trademarks
+
+- **Tux**, the Linux mascot, was created by Larry Ewing (lewing@isc.tamu.edu) using The GIMP.
+- Distribution names and logos are trademarks of their respective owners. This project is not affiliated with or endorsed by them.
