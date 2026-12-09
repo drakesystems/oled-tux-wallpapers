@@ -45,3 +45,7 @@ Click a wallpaper to open it at full size.
 
 - **Tux**, the Linux mascot, was created by Larry Ewing (lewing@isc.tamu.edu) using The GIMP.
 - Distribution names and logos are trademarks of their respective owners. This project is not affiliated with or endorsed by them.
+
+## License
+
+To the extent possible under law, drakesystems has waived all copyright and related rights to this artwork under [CC0 1.0](LICENSE). This does not cover Tux or any distribution names and logos, which remain subject to their owners' terms.
