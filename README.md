@@ -3,7 +3,7 @@
 Minimalist wallpapers for 15 Linux distributions: Tux with a neon glow and distro emblem on true black (`#000000`).
 
 <p align="center">
-  <img src="images/arch.jpeg" width="800" alt="Arch Linux neon Tux wallpaper">
+  <img src="thumbs/arch.jpeg" width="800" alt="Arch Linux neon Tux wallpaper">
 </p>
 
 ## Features
@@ -19,11 +19,11 @@ Click a wallpaper to open it at full size.
 
 | | | |
 |:---:|:---:|:---:|
-| <a href="images/arch.jpeg"><img src="images/arch.jpeg" width="260" alt="Arch Linux"></a><br>**Arch Linux** | <a href="images/bazzite.jpeg"><img src="images/bazzite.jpeg" width="260" alt="Bazzite"></a><br>**Bazzite** | <a href="images/cachy.jpeg"><img src="images/cachy.jpeg" width="260" alt="CachyOS"></a><br>**CachyOS** |
-| <a href="images/debian.jpeg"><img src="images/debian.jpeg" width="260" alt="Debian"></a><br>**Debian** | <a href="images/endeavour.jpeg"><img src="images/endeavour.jpeg" width="260" alt="EndeavourOS"></a><br>**EndeavourOS** | <a href="images/fedora.jpeg"><img src="images/fedora.jpeg" width="260" alt="Fedora"></a><br>**Fedora** |
-| <a href="images/kali.jpeg"><img src="images/kali.jpeg" width="260" alt="Kali Linux"></a><br>**Kali Linux** | <a href="images/linuxmint.jpeg"><img src="images/linuxmint.jpeg" width="260" alt="Linux Mint"></a><br>**Linux Mint** | <a href="images/manjaro.jpeg"><img src="images/manjaro.jpeg" width="260" alt="Manjaro"></a><br>**Manjaro** |
-| <a href="images/nix.jpeg"><img src="images/nix.jpeg" width="260" alt="NixOS"></a><br>**NixOS** | <a href="images/opensuse.jpeg"><img src="images/opensuse.jpeg" width="260" alt="openSUSE"></a><br>**openSUSE** | <a href="images/parrot.jpeg"><img src="images/parrot.jpeg" width="260" alt="Parrot OS"></a><br>**Parrot OS** |
-| <a href="images/popos.jpeg"><img src="images/popos.jpeg" width="260" alt="Pop!_OS"></a><br>**Pop!_OS** | <a href="images/rhel.jpeg"><img src="images/rhel.jpeg" width="260" alt="Red Hat Enterprise Linux"></a><br>**RHEL** | <a href="images/ubuntu.jpeg"><img src="images/ubuntu.jpeg" width="260" alt="Ubuntu"></a><br>**Ubuntu** |
+| <a href="images/arch.jpeg"><img src="thumbs/arch.jpeg" width="260" alt="Arch Linux"></a><br>**Arch Linux** | <a href="images/bazzite.jpeg"><img src="thumbs/bazzite.jpeg" width="260" alt="Bazzite"></a><br>**Bazzite** | <a href="images/cachy.jpeg"><img src="thumbs/cachy.jpeg" width="260" alt="CachyOS"></a><br>**CachyOS** |
+| <a href="images/debian.jpeg"><img src="thumbs/debian.jpeg" width="260" alt="Debian"></a><br>**Debian** | <a href="images/endeavour.jpeg"><img src="thumbs/endeavour.jpeg" width="260" alt="EndeavourOS"></a><br>**EndeavourOS** | <a href="images/fedora.jpeg"><img src="thumbs/fedora.jpeg" width="260" alt="Fedora"></a><br>**Fedora** |
+| <a href="images/kali.jpeg"><img src="thumbs/kali.jpeg" width="260" alt="Kali Linux"></a><br>**Kali Linux** | <a href="images/linuxmint.jpeg"><img src="thumbs/linuxmint.jpeg" width="260" alt="Linux Mint"></a><br>**Linux Mint** | <a href="images/manjaro.jpeg"><img src="thumbs/manjaro.jpeg" width="260" alt="Manjaro"></a><br>**Manjaro** |
+| <a href="images/nix.jpeg"><img src="thumbs/nix.jpeg" width="260" alt="NixOS"></a><br>**NixOS** | <a href="images/opensuse.jpeg"><img src="thumbs/opensuse.jpeg" width="260" alt="openSUSE"></a><br>**openSUSE** | <a href="images/parrot.jpeg"><img src="thumbs/parrot.jpeg" width="260" alt="Parrot OS"></a><br>**Parrot OS** |
+| <a href="images/popos.jpeg"><img src="thumbs/popos.jpeg" width="260" alt="Pop!_OS"></a><br>**Pop!_OS** | <a href="images/rhel.jpeg"><img src="thumbs/rhel.jpeg" width="260" alt="Red Hat Enterprise Linux"></a><br>**RHEL** | <a href="images/ubuntu.jpeg"><img src="thumbs/ubuntu.jpeg" width="260" alt="Ubuntu"></a><br>**Ubuntu** |
 
 ## Usage
 
