@@ -10,7 +10,7 @@ Minimalist wallpapers for 15 Linux distributions: Tux with a neon glow and distr
 
 - **True black background:** OLED and AMOLED pixels stay off, for deep contrast and potential power savings
 - **Clean design:** no text labels, just Tux, a neon outline, glowing eyes and the distro emblem
-- **16:9:** made for desktop monitors and laptops
+- **8000x4500 (16:9):** sharp on desktop and laptop displays, including 4K and 5K
 - **Consistent template:** looks cohesive in a slideshow or when you distro-hop
 
 ## Gallery
